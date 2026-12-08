@@ -1,0 +1,4 @@
+.pages-search-results { position: absolute; z-index: 5; top: 55px; right: 0; width: min(430px, 80vw); padding: 14px; border: 1px solid #63857066; border-radius: 16px; background: #10241af5; color: #e4eee7; font: 13px/1.6 sans-serif; box-shadow: 0 12px 30px #0003; }
+.pages-search-results[hidden], .site-header:not(.is-search-open) .pages-search-results { display: none; }
+.pages-search-results a { display: block; padding: 11px 12px; border-radius: 7px; color: #e4eee7; text-decoration: none; }
+.pages-search-results a:hover, .pages-search-results a:focus-visible { background: #1c3828; outline-color: #a7e8bf; }

@@ -1,0 +1,40 @@
+/* Native controls and readable labels sit above decorative liquidGL lenses. */
+.liquid-home .liquid-gl-control { position: relative; border: 1px solid #bfecd34a; border-radius: 999px; background: linear-gradient(135deg, #d9ffe91a, #71ba9410 50%, #e2fff41c); box-shadow: inset 0 1px 0 #edfff54a, inset 0 -1px 0 #b5e4c31a, 0 5px 18px #0002; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: border-color .25s, box-shadow .25s, background .25s; }
+.liquid-home .liquid-gl-control::before { content: ""; position: absolute; z-index: 0; inset: 0; border-radius: inherit; background: radial-gradient(100% 80% at 18% 0, #edfff529, transparent 65%), linear-gradient(155deg, #fff2, transparent 35%, transparent 65%, #fff1); pointer-events: none; }
+.liquid-home .liquid-gl-control:hover { border-color: #dcffee8c; box-shadow: inset 0 1px 0 #ffffff80, inset 0 -1px 0 #b5e4c330, 0 6px 25px #83cfa31a; }
+.liquid-home .liquid-gl-control[data-liquid-glass="gpu"] { background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.liquid-home .liquid-gl-lens { position: absolute !important; display: block; z-index: 2; inset: 0; width: 100%; height: 100%; border-radius: inherit; pointer-events: none !important; user-select: none; }
+.liquid-home .liquid-gl-control > :not(.liquid-gl-lens, .liquid-ripple) { position: relative; z-index: 3; }
+.liquid-home .liquid-button-primary.liquid-gl-control { color: #f1fff5; border-color: #c6fadb99; background: linear-gradient(130deg, #b0efc14a, #36885d66); box-shadow: inset 0 1px #effff29c, inset 0 -1px #9fe8ba33, 0 5px 26px #59b78124; }
+.liquid-home .liquid-button-primary.liquid-gl-control[data-liquid-glass="gpu"] { background: transparent; }
+.liquid-home .liquid-button-primary.liquid-gl-control:hover { color: #fff; border-color: #e1ffeb; }
+.liquid-home .liquid-button-quiet.liquid-gl-control { color: #e7f7ed; }
+.liquid-home .liquid-text-link.liquid-gl-control { min-height: 48px; padding: 11px 21px; gap: 30px; margin-top: 12px; }
+.liquid-home .liquid-film-toggle.liquid-gl-control { display: grid; grid-template-areas: "control"; padding: 0; place-items: center; color: #f3fff7; }
+.liquid-home .liquid-film-toggle.liquid-gl-control svg { grid-area: control; width: 21px; height: 21px; }
+/* A local sticky anchor puts the video lens over the opaque video, below its
+   native SVG control. The other lenses keep sharing the page/header canvases. */
+.liquid-home .liquid-film-toggle .liquid-gl-lens { position: sticky !important; grid-area: control; align-self: stretch; overflow: hidden; }
+.liquid-home .liquid-card-arrow.liquid-gl-control { width: 39px; height: 39px; flex-shrink: 0; color: #e0f2e6; }
+.liquid-home .liquid-explore-card:hover .liquid-card-arrow.liquid-gl-control { background: #b3e8c51a; color: #f3fff7; transform: translate(2px, -2px); }
+.liquid-home .search-button.liquid-gl-control { display: grid; width: 38px; height: 38px; padding: 8px; place-items: center; }
+.liquid-home .search-button.liquid-gl-control svg { overflow: hidden; }
+body.home.liquid-home .site-header-bar { grid-template-columns: auto minmax(0, 1fr) auto; gap: clamp(14px, 2vw, 28px); }
+body.home.liquid-home .site-nav { gap: 9px; }
+body.home.liquid-home .site-nav { justify-content: center; }
+body.home.liquid-home .nav-group > a.liquid-gl-control { height: 38px; min-height: 38px; padding-inline: 13px; border-color: #b8e1c32b; }
+body.home.liquid-home .nav-group > a.liquid-gl-control > span::after { display: none; }
+body.home.liquid-home .nav-group > a.liquid-gl-control:hover { border-color: #d6fce178; color: #e5f9ec; }
+body.home.liquid-home .nav-group:last-child > a.liquid-gl-control { border-color: #c2efcf66; }
+@media (max-width: 1100px) { body.home.liquid-home .site-nav { gap: 4px; }body.home.liquid-home .nav-group > a.liquid-gl-control { padding-inline: 8px; font-size: 11px; } }
+@media (max-width: 760px) {
+  body.home.liquid-home .header-utilities { gap: 9px; }
+  .liquid-home .mobile-nav-toggle.liquid-gl-control { display: grid; width: 38px; height: 38px; padding: 8px; }
+  body.home.liquid-home .site-header.is-mobile-nav-open .mobile-nav-toggle.liquid-gl-control > span:nth-of-type(2) { transform: translateY(-3.75px) rotate(-45deg); }
+  body.home.liquid-home .site-nav { padding: 14px; }
+  body.home.liquid-home .nav-group > a.liquid-gl-control,
+  body.home.liquid-home .nav-group:last-child > a.liquid-gl-control { height: 44px; margin: 5px 0; padding: 0 15px; border: 1px solid #b8e1c32b; }
+  .liquid-home .liquid-film-toggle.liquid-gl-control { padding: 0; }
+  .liquid-home .liquid-gl-lens { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .liquid-home .liquid-gl-control { transition: none; }.liquid-home .liquid-gl-lens { display: none; } }

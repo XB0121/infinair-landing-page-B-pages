@@ -1,0 +1,57 @@
+.infinair-manufacturing-page { background: #fff; }
+.manufacturing-page { background: #fff; color: var(--ink); }
+.manufacturing-hero { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: 470px; padding: 150px 9vw 64px; background: #053b28; color: #fff; }
+.manufacturing-hero::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, rgba(3,25,17,.75), rgba(3,25,17,.15)); }
+.manufacturing-hero-image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.manufacturing-hero-copy { max-width: 1000px; }
+.manufacturing-hero .eyebrow { color: rgba(255,255,255,.85); }
+.manufacturing-hero h1 { margin: 0; font-size: clamp(40px, 5.3vw, 78px); line-height: 1.08; letter-spacing: -.04em; font-weight: 500; }
+.manufacturing-hero-copy > p:last-child { margin: 25px 0 0; color: rgba(255,255,255,.85); font-size: 18px; line-height: 1.7; }
+.manufacturing-content { max-width: 1600px; padding: 0 9vw; margin: auto; }
+.manufacturing-breadcrumbs { padding: 28px 0; border-bottom: 1px solid #e3e7e4; font-size: 12px; color: #697279; }
+.manufacturing-breadcrumbs ol { display: flex; flex-wrap: wrap; gap: 10px 0; margin: 0; padding: 0; list-style: none; }
+.manufacturing-breadcrumbs li + li::before { content: "›"; margin: 0 14px; color: #a4aca7; }
+.manufacturing-breadcrumbs a { color: inherit; text-decoration: none; }
+.manufacturing-breadcrumbs [aria-current] { color: var(--accent); }
+.manufacturing-layout { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 6vw; padding: 72px 0 90px; align-items: start; }
+.manufacturing-page .eyebrow { margin: 0 0 22px; }
+.manufacturing-content .eyebrow { color: var(--accent); }
+.manufacturing-nav { position: sticky; top: 112px; }
+.manufacturing-nav > a { display: block; padding: 20px 0; border-top: 1px solid #dce3de; color: #25352d; text-decoration: none; font-size: 15px; line-height: 1.65; }
+.manufacturing-nav > a span { display: block; margin-bottom: 8px; color: var(--accent); font-size: 12px; }
+.manufacturing-chapter, .manufacturing-article { scroll-margin-top: 112px; }
+.manufacturing-chapter + .manufacturing-chapter { margin-top: 80px; }
+.manufacturing-chapter h2 { margin: 0; font-size: clamp(30px, 3.1vw, 44px); line-height: 1.2; font-weight: 500; letter-spacing: -.035em; }
+.manufacturing-topic-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; margin: 32px 0 44px; }
+.manufacturing-topic-links a { display: grid; grid-template-columns: 28px minmax(0, 1fr); align-items: start; gap: 14px; padding: 18px 20px; border: 1px solid #dce5df; background: #f4f7f5; text-decoration: none; line-height: 1.65; }
+.manufacturing-topic-number { padding-top: 2px; color: var(--accent); font-size: 14px; font-weight: 600; }
+.manufacturing-topic-title { color: #25352d; font-size: 16px; font-weight: 500; overflow-wrap: anywhere; }
+.manufacturing-topic-links a:hover { background: #eaf2ed; border-color: #acc6b8; text-decoration: none; }
+.manufacturing-topic-links a:hover .manufacturing-topic-title { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.manufacturing-article { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 22px; padding: 36px 0; border-top: 1px solid #e3e7e4; }
+.manufacturing-article-number { padding-top: 7px; color: var(--accent); font-size: 12px; }
+.manufacturing-article h3 { margin: 0 0 22px; color: #25352d; font-size: 25px; font-weight: 500; line-height: 1.35; letter-spacing: -.02em; }
+.manufacturing-article-body > p { margin: 0 0 20px; color: #626c70; font-size: 15px; line-height: 1.9; }
+.manufacturing-article-body > p:last-child { margin-bottom: 0; }
+.manufacturing-photo { margin: 0 0 26px; }
+.manufacturing-section-image { display: block; width: 100%; height: auto; border: 1px solid #e3e7e4; }
+.manufacturing-photo figcaption { margin-top: 12px; font-size: 12px; line-height: 1.7; color: #626c70; }
+.manufacturing-page a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+.manufacturing-page a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 1180px) {
+  .manufacturing-topic-links { grid-template-columns: 1fr; }
+}
+@media (max-width: 1000px) {
+  .manufacturing-layout { grid-template-columns: 160px minmax(0, 1fr); gap: 35px; }
+}
+@media (max-width: 760px) {
+  .manufacturing-hero { min-height: 380px; padding: 120px 20px 48px; }
+  .manufacturing-content { padding: 0 20px; }
+  .manufacturing-layout { grid-template-columns: 1fr; gap: 44px; padding: 44px 0 60px; }
+  .manufacturing-nav { position: static; }
+  .manufacturing-nav > a { padding: 16px 0; }
+  .manufacturing-article { grid-template-columns: 22px minmax(0, 1fr); gap: 12px; padding: 30px 0; }
+  .manufacturing-article h3 { font-size: 22px; }
+  .manufacturing-chapter + .manufacturing-chapter { margin-top: 52px; }
+  .manufacturing-chapter, .manufacturing-article { scroll-margin-top: 84px; }
+}
